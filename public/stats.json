@@ -1,0 +1,54 @@
+{
+  "shows": [
+    {
+      "title": "Stranger Things",
+      "seasons": [
+        { "season": 1, "year": 2016, "episodes": 8, "cost": 36000000, "profit": 100000000, "rating": 8.7 },
+        { "season": 2, "year": 2017, "episodes": 9, "cost": 40000000, "profit": 150000000, "rating": 8.5 },
+        { "season": 3, "year": 2019, "episodes": 8, "cost": 50000000, "profit": 200000000, "rating": 8.6 },
+        { "season": 4, "year": 2022, "episodes": 9, "cost": 70000000, "profit": 300000000, "rating": 8.8 }
+      ]
+    },
+    {
+      "title": "Dark",
+      "seasons": [
+        { "season": 1, "year": 2017, "episodes": 10, "cost": 12000000, "profit": 40000000, "rating": 8.8 },
+        { "season": 2, "year": 2019, "episodes": 8, "cost": 15000000, "profit": 55000000, "rating": 8.7 },
+        { "season": 3, "year": 2020, "episodes": 8, "cost": 18000000, "profit": 60000000, "rating": 8.9 }
+      ]
+    },
+    {
+      "title": "Money Heist",
+      "seasons": [
+        { "season": 1, "year": 2017, "episodes": 13, "cost": 8000000, "profit": 25000000, "rating": 8.2 },
+        { "season": 2, "year": 2017, "episodes": 9, "cost": 10000000, "profit": 35000000, "rating": 8.4 },
+        { "season": 3, "year": 2019, "episodes": 8, "cost": 14000000, "profit": 110000000, "rating": 8.3 },
+        { "season": 4, "year": 2020, "episodes": 8, "cost": 16000000, "profit": 130000000, "rating": 8.2 },
+        { "season": 5, "year": 2021, "episodes": 10, "cost": 20000000, "profit": 150000000, "rating": 8.0 }
+      ]
+    }
+  ],
+  "movies": [
+    {
+      "title": "Extraction",
+      "year": 2020,
+      "cost": 65000000,
+      "profit": 200000000,
+      "rating": 7.0
+    },
+    {
+      "title": "Bird Box",
+      "year": 2018,
+      "cost": 19000000,
+      "profit": 90000000,
+      "rating": 6.6
+    },
+    {
+      "title": "The Irishman",
+      "year": 2019,
+      "cost": 159000000,
+      "profit": 200000000,
+      "rating": 7.8
+    }
+  ]
+}
